@@ -92,6 +92,7 @@ namespace TP.Backend.API.Controllers
         }
 
         [HttpPut("{id}/aprovar")]
+        [Authorize(Roles = "Administrador")]
         public async Task<IActionResult> AprovarProduto(int id, [FromBody] decimal margemPercentagem)
         {
             var produto = await _context.Produtos.FindAsync(id);
