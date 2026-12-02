@@ -91,7 +91,7 @@ namespace TP.Backend.API.Controllers
         // PUT: api/encomendas/{id}/estado
         // É AQUI QUE O STOCK É DESCONTADO
         [HttpPut("{id}/estado")]
-        [Authorize(Roles = "Administrador,Funcionário")] // Só gestão pode fazer isto
+        [Authorize(Roles = "Administrador,Funcionario")] // Só gestão pode fazer isto
         public async Task<IActionResult> AlterarEstadoEncomenda(int id, [FromBody] string novoEstado)
         {
             // 1. Carregar a encomenda e os produtos associados

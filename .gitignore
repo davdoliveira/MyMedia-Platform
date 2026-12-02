@@ -64,3 +64,6 @@ TestResults/
 
 # User-specific launch settings (optional)
 *.launch.json
+
+
+.env

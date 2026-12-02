@@ -13,7 +13,7 @@ namespace TP.Backend.Data
             var userManager = serviceProvider.GetRequiredService<UserManager<ApplicationUser>>();
             var roleManager = serviceProvider.GetRequiredService<RoleManager<IdentityRole>>();
 
-            context.Database.EnsureCreated();
+            await context.Database.MigrateAsync();
 
             string[] roles = { "Administrador", "Cliente", "Fornecedor", "Funcionario" };
             foreach (var role in roles)

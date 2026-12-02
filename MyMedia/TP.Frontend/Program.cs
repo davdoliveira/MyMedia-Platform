@@ -19,8 +19,7 @@ builder.Services.AddScoped<ICarrinhoService, CarrinhoService>();
 // Adiciona isto junto aos outros AddHttpClient
 
 // --- Configuração da API ---
-// URL da tua API (Confirma se a porta 7140 está correta no launchSettings.json da API)
-string apiUrl = "https://localhost:7140";
+string apiUrl = builder.Configuration["Api:BaseUrl"] ?? "https://localhost:7140";
 
 // Registar HttpClient para Produtos
 builder.Services.AddHttpClient<IProdutosService, ProdutosService>(client =>

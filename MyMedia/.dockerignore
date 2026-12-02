@@ -1,0 +1,10 @@
+**/bin
+**/obj
+**/.vs
+**/*.user
+**/appsettings.Development.json
+**/node_modules
+# Fora do contentor: app MAUI (precisa de workloads móveis), testes e documentação
+TP.Frontend.Mobile
+TP.Tests
+Docs
